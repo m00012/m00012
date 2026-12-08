@@ -27,13 +27,6 @@ Building side projects that mix data, design, and problem-solving.
 
 
 
-### 🤝 Let’s Connect
-🌐 [LinkedIn](https://www.linkedin.com/in/mekides-kasse)  
-📧 mekidesk27@gmail.com  
-💻 [Portfolio coming soon!]
-
-
-
  “Code is like gardening — patience, care, and iteration make it grow.”
 
 <!--
